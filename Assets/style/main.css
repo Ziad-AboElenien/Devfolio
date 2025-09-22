@@ -1,31 +1,39 @@
 html {
     scroll-padding-top: 70px;
-    --main-color:#0078ff ;
+    --main-color: #0078ff;
+}
+
+div.arrow
+{
+    width: 2rem;
+    height: 2rem;
+    background-color: #b3d1efed;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 2;
 }
 
 .navbar-nav .nav-link {
-    color: white ;
+    color: white;
     font-size: 16px;
     line-height: 24px;
     font-weight: 600;
     margin-inline: 10px;
 }
 
-.navbar-nav .nav-link.active
-{
-    color: var(--main-color) ;
+.navbar-nav .nav-link.active {
+    color: var(--main-color);
 }
 
 
-.navbar-nav .nav-link.active::after
-{
+.navbar-nav .nav-link.active::after {
     transform: scaleX(100%);
     transform-origin: left;
     border-color: var(--main-color);
 }
 
-nav
-{
+nav {
     background-color: rgba(0, 0, 0, 0.915);
 }
 
@@ -34,6 +42,10 @@ nav a#fol {
     font-size: 28px;
     line-height: 34px;
     font-weight: 600;
+}
+
+.dropdown .dropdown-menu .dropdown:hover>.dropdown-menu {
+    display: block;
 }
 
 
@@ -48,11 +60,10 @@ nav a#fol {
     transition: all .3s;
 }
 
-@media screen and (max-width: 992px)
-{
+@media screen and (max-width: 992px) {
     .navbar .nav-link::after {
-    right: 80%;
-    left: 10px;
+        right: 80%;
+        left: 10px;
     }
 }
 
@@ -97,7 +108,7 @@ nav a#fol {
 }
 
 @media screen and (min-width: 992px) {
-    
+
     .home h1 {
         font-size: 72px;
         line-height: 82px;
@@ -106,7 +117,7 @@ nav a#fol {
     }
 
     #home .typing {
-    font-size: 40px;
+        font-size: 40px;
     }
 }
 
@@ -121,10 +132,15 @@ nav a#fol {
     width: 0ch;
     color: #fff;
     animation-fill-mode: both;
+    -webkit-transform: translateX(-50%);
+    -moz-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    -o-transform: translateX(-50%);
 }
 
 #home .typing span:nth-child(1) {
     animation: word1 9s steps(8, end) infinite;
+    -webkit-animation: word1 9s steps(8, end) infinite;
 }
 
 #home .typing span:nth-child(2) {
@@ -343,6 +359,10 @@ nav a#fol {
     width: 40px;
     transform: translateX(-50%);
     border: 2px solid var(--main-color);
+    -webkit-transform: translateX(-50%);
+    -moz-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    -o-transform: translateX(-50%);
 }
 
 .counter {
@@ -366,6 +386,7 @@ nav a#fol {
 .counter .item .icon {
     transition: transform 1s;
 }
+
 .counter .item:hover .icon {
     transform: rotatey(360deg);
 }
@@ -599,4 +620,12 @@ nav a#fol {
 .contact .container {
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
     border-radius: 5px;
+}
+
+
+
+
+
+.dropdown .dropdown-menu .dropdown:hover>.dropdown-menu {
+    display: block;
 }

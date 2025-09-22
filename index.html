@@ -19,7 +19,9 @@
 </head>
 
 <body data-bs-spy="scroll" data-bs-target="#navbar-example">
-    <nav is="navbar-example" class="z-3 pt-4 navbar position-fixed top-0 start-0 end-0  navbar-expand-lg">
+
+    <div class="arrow rounded-circle d-flex justify-content-center align-items-center"><a  class="arrow text-dark" href="#home"><i class="fa-solid fa-arrow-up"></i></a></div>
+    <nav id="navbar-example" class="z-3 pt-4 navbar position-fixed top-0 start-0 end-0  navbar-expand-lg">
         <div class="container container-fluid">
             <a id="fol" class="navbar-brand" href="#">Devfolio</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
@@ -50,7 +52,14 @@
                         </a>
                         <ul class="dropdown-menu">
                             <li><a class="dropdown-item" href="#">DROP DOWN 1</a></li>
-                            <li><a class="dropdown-item" href="#">DROP DOWN 2</a></li>
+                            <li class="position-relative dropdown"><a class="dropdown-item dropdown-toggle" href="#"
+                                    role="button" data-bs-toggle="dropdown" aria-expanded="false">DROP DOWN 2</a>
+                                <ul class="dropdown-menu position-absolute top-100 start-100">
+                                    <li><a class="dropdown-item" href="#">DROP DOWN 1</a></li>
+                                    <li><a class="dropdown-item" href="#">DROP DOWN 3</a></li>
+                                    <li><a class="dropdown-item" href="#">DROP DOWN 4</a></li>
+                                </ul>
+                            </li>
                             <li><a class="dropdown-item" href="#">DROP DOWN 3</a></li>
                             <li><a class="dropdown-item" href="#">DROP DOWN 4</a></li>
                         </ul>
@@ -287,7 +296,7 @@
             <div class="row gy-5 mt-5 pb-5">
                 <div class="item col-md-4">
                     <div class="bg-white card">
-                        <div class="overflow-hidden"><img class="w-100 rounded-top-3" src="./images/work-1.jpg"
+                        <div class="overflow-hidden rounded-top-3"><img class="w-100 rounded-top-3" src="./images/work-1.jpg"
                                 alt="wor"></div>
                         <div class="row">
                             <div class="con col-8 ps-4">
@@ -302,7 +311,7 @@
                 </div>
                 <div class="item col-md-4">
                     <div class="bg-white card">
-                        <div class="overflow-hidden"><img class="w-100 rounded-top-3" src="./images/work-2.jpg"
+                        <div class="overflow-hidden rounded-top-3"><img class="w-100 rounded-top-3" src="./images/work-2.jpg"
                                 alt="wor"></div>
                         <div class="row">
                             <div class="con col-8 ps-4">
@@ -317,7 +326,7 @@
                 </div>
                 <div class="item col-md-4">
                     <div class="bg-white card">
-                        <div class="overflow-hidden"><img class="w-100 rounded-top-3" src="./images/work-3.jpg"
+                        <div class="overflow-hidden rounded-top-3"><img class="w-100 rounded-top-3" src="./images/work-3.jpg"
                                 alt="wor"></div>
                         <div class="row">
                             <div class="con col-8 ps-4">
@@ -332,7 +341,7 @@
                 </div>
                 <div class="item col-md-4">
                     <div class="bg-white card">
-                        <div class="overflow-hidden"><img class="w-100 rounded-top-3" src="./images/work-4.jpg"
+                        <div class="overflow-hidden rounded-top-3"><img class="w-100 rounded-top-3" src="./images/work-4.jpg"
                                 alt="wor"></div>
                         <div class="row">
                             <div class="con col-8 ps-4">
@@ -347,7 +356,7 @@
                 </div>
                 <div class="item col-md-4">
                     <div class="bg-white card">
-                        <div class="overflow-hidden"><img class="w-100 rounded-top-3" src="./images/work-5.jpg"
+                        <div class="overflow-hidden rounded-top-3"><img class="w-100 rounded-top-3" src="./images/work-5.jpg"
                                 alt="wor"></div>
                         <div class="row">
                             <div class="con col-8 ps-4">
@@ -362,7 +371,7 @@
                 </div>
                 <div class="item col-md-4">
                     <div class="bg-white card">
-                        <div class="overflow-hidden"><img class="w-100 rounded-top-3" src="./images/work-6.jpg"
+                        <div class="overflow-hidden rounded-top-3"><img class="w-100 rounded-top-3" src="./images/work-6.jpg"
                                 alt="wor"></div>
                         <div class="row">
                             <div class="con col-8 ps-4">
